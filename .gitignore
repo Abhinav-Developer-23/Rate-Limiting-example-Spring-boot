@@ -1,0 +1,81 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Logs ###
+logs/
+*.log
+debug.log
+trace.log
+
+### OS files ###
+.DS_Store
+Thumbs.db
+
+### Build / Runtime ###
+target/
+.classpath
+.project
+.settings/
+*.jar
+
+### Gradle ###
+.gradle/
+build/
+
+# Keep Gradle wrapper JAR tracked
+!gradle/wrapper/gradle-wrapper.jar
+
+### Environment / Secrets ###
+.env
+*.env
+*.local
+*.secret
+
+### IntelliJ IDEA (extra safety) ###
+*.iml
+*.ipr
+*.iws
+.idea/
+
+### Eclipse / STS (extra safety) ###
+*.classpath
+*.project
+.settings/
+.apt_generated/
+.factorypath/
+
